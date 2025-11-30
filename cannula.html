@@ -112,8 +112,8 @@ body {
 </div>
 
 <!-- الأصوات -->
-<audio id="bgMusic" src="./kids.mp3" style="display:none" loop></audio>
-<audio id="laughSound" src="./kids22.mp3" style="display:none"></audio>
+ <audio id="bgMusic" src="./kids.mp3" style="display:none" loop></audio>
+<audio id="laughSound" src="./kids22.mp3" style="display:none"></audio> 
 
 <a href="index.html" class="btn">العودة للصفحة الرئيسية</a>
 
@@ -138,9 +138,9 @@ const nav = document.getElementById("navButtons");
 const layers = document.querySelectorAll(".image-layer");
 
 const bgMusic = document.getElementById("bgMusic");
-bgMusic.volume = 0.01;
+bgMusic.volume = 0;
 const laughSound = document.getElementById("laughSound");
-laughSound.volume = 0.1;
+laughSound.volume = 0;
 
 let index = 0;
 let current = 0;
